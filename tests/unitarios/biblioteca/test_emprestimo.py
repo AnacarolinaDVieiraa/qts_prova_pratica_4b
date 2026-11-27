@@ -18,7 +18,7 @@ def test_dias_atraso_igual_a_zero():
 def test_dias_atraso_negativo():
     assert calcular_multa_atraso (-1) == 0.0
 
-def test_dias_de_atraso_igual_a_quatro():
+def test_dias_de_atraso_igual_a_1():
     assert calcular_multa_atraso (1) == 1.50
 
 def test_dias_de_atraso_igual_a_sete():
@@ -30,13 +30,13 @@ def test_dias_de_atraso_maior_que_sete():
 # acrescentando test
 
 def test_desconto_professor():
-    assert calcular_multa_atraso (4, "professor") == 3.00
+    assert calcular_multa_atraso (4, "professor") == 3.0
 
 def test_desconto_professor_uma_maiuscula():
-    assert calcular_multa_atraso (4, "Professor") == 3.00
+    assert calcular_multa_atraso (4, "Professor") == 3.0
 
 def test_desconto_professor__tudo_maiusculo():
-    assert calcular_multa_atraso (4, "PROFESSOR") == 3.00
+    assert calcular_multa_atraso (4, "PROFESSOR") == 3.0
 
 def test_desconto_funcionario():
     assert calcular_multa_atraso (10, "funcionario") == 28.0
