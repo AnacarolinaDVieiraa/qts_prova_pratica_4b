@@ -26,3 +26,20 @@ def test_dias_de_atraso_igual_a_sete():
 
 def test_dias_de_atraso_maior_que_sete():
     assert calcular_multa_atraso (8) == 29.0
+
+# acrescentando test
+
+def test_desconto_professor():
+    assert calcular_multa_atraso (4, "professor") == 3.00
+
+def test_desconto_professor_uma_maiuscula():
+    assert calcular_multa_atraso (4, "Professor") == 3.00
+
+def test_desconto_professor__tudo_maiusculo():
+    assert calcular_multa_atraso (4, "PROFESSOR") == 3.00
+
+def test_desconto_funcionario():
+    assert calcular_multa_atraso (10, "funcionario") == 28.0
+
+def test_teto_maximo():
+    assert calcular_multa_atraso (25, "aluno") == 60.0
